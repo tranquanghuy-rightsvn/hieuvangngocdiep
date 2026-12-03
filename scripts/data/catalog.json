@@ -773,5 +773,18 @@
   "name": "Vàng song hỷ",
   "desc": "Quà tặng cho ngày trọng đại, miếng vàng song hỷ vô cùng tinh tế và bắt mắt",
   "price": 450000
+ },
+ {
+  "id": "ND-Q26",
+  "img": "nd-q26__1",
+  "cat": "qua-tang",
+  "sub": "Charm Vàng",
+  "gold": "Vàng 999.9",
+  "weight": "5 li",
+  "featured": true,
+  "isNew": true,
+  "name": "Miếng vàng Song Hỷ",
+  "desc": "Quà tặng cho ngày cưới lứa đôi",
+  "price": 450000
  }
 ]
