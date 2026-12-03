@@ -760,5 +760,18 @@
   "isNew": true,
   "name": "Lắc Liên Hoa Trường Mệnh",
   "desc": "Lắc Liên Hoa Trường mệnh đem lại may mắn cho người đeo lên tay"
+ },
+ {
+  "id": "ND-Q25",
+  "img": "nd-q25__1",
+  "cat": "qua-tang",
+  "sub": "Charm Vàng",
+  "gold": "Vàng 999.9",
+  "weight": "1 Phân",
+  "featured": true,
+  "isNew": true,
+  "name": "Vàng song hỷ",
+  "desc": "Quà tặng cho ngày trọng đại, miếng vàng song hỷ vô cùng tinh tế và bắt mắt",
+  "price": 450000
  }
 ]
