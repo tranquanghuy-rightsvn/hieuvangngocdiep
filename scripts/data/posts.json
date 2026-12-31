@@ -1,5 +1,14 @@
 [
  {
+  "slug": "thong-bao-nghi-le",
+  "title": "Thông báo nghỉ lễ",
+  "cat": "cua-hang",
+  "date": "31/12/2026",
+  "cover": "thong-bao-nghi-le-cover.jpg",
+  "excerpt": "Hiệu vàng Ngọc Diệp xin thông báo nghỉ lễ",
+  "updated_at": "2026-12-31T02:58:09Z"
+ },
+ {
   "slug": "qua-tang-tri-an-ngay-phu-nu-viet-nam-20-10",
   "title": "Quà tặng tri ân nhân ngày Phụ nữ Việt Nam 20/10",
   "cat": "cua-hang",
